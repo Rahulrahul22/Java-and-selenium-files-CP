@@ -1,0 +1,15 @@
+package Session1;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+
+public class TitleDemo {
+	public static void main(String[] args) {
+		WebDriver tr =new FirefoxDriver();
+		tr.get("https://www.google.com/");
+		String str=tr.getTitle();
+		System.out.println(str);
+	}
+
+
+}

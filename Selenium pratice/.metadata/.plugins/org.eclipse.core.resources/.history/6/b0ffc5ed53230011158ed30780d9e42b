@@ -1,0 +1,20 @@
+package Session1;
+
+import java.awt.Desktop.Action;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.interactions.Actions;
+
+public class DragDrop {
+public static void main(String[] args) {
+	WebDriver dr=new ChromeDriver();
+	dr.get("https://artoftesting.com/samplesiteforselenium");
+	WebElement d1=dr.findElement(By.id("targetDiv"));
+	WebElement d2=dr.findElement(By.id("myImage"));
+	Actions act =new Actions(dr);
+	act.dragAndDrop(d2, d1).build().perform();
+}
+}

@@ -1,0 +1,19 @@
+package Session1;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Task3 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		 WebDriver dr=new ChromeDriver();
+			dr.get("https://demo.automationtesting.in/Register.html");
+			dr.findElement(By.xpath("//input[@placeholder='First Name']")).sendKeys("Rahul");
+			dr.findElement(By.xpath("//input[@placeholder='Last Name']")).sendKeys("Rahul");
+			dr.findElement(By.xpath("//input[@type='email']")).sendKeys("rah@email.com");
+			dr.findElement(By.xpath("//input[@type='tel']")).sendKeys("9876578976");
+	}
+
+}

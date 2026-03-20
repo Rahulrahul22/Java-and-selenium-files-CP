@@ -1,0 +1,9 @@
+package testng;
+
+import org.testng.annotations.Test;
+
+public class TestNgGroup {
+  @Test
+  public void f() {
+  }
+}

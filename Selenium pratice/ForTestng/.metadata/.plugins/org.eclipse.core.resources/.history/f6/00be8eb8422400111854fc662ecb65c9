@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+      <class name="testng.NewTest3"/>    
+                  <class name="testng.NewTest1"/>
+                        <class name="testng.NewTest"/>
+                              <class name="testng.OpenBrowser"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

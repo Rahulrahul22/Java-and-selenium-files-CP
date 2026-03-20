@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+  <group>
+  <run>
+  <include name="sanity"/>
+  </run>
+  </group>
+  
+    <classes>
+       <class name="testng.TestNgGroup"/>
+                     
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

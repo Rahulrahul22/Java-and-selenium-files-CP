@@ -1,0 +1,7 @@
+
+public class C {
+   
+	public C m1() {
+		return new  C();
+	}
+}

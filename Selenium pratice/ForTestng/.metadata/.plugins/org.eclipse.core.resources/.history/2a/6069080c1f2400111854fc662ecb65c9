@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+      <class name="testng."/>
+      <parameter name="username" value="afaf"/>
+       <parameter name="password" value="123"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
